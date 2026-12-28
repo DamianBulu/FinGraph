@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Secrets & local configs
+.env
+
+# IDEs
+.idea/
+.vscode/
+
+# Data & artifacts (nu îngreunăm repo-ul)
+data/*.parquet
+data/*.db
+data/nasdaq_exteral_data.csv
+data/fingraph
+data/graph.pt
+data/gnn_*.pt
+data/gat_artifacts_all.pt
+# Păstrăm gat_artifacts_price_only.pt, CSV-urile de rezultate și edges.csv pentru dashboard!
+
+# Models & logs (fișierele din models/ au 0 bytes)
+models/*.pt
+models/*.pkl
+mlruns/
+
+# Notebooks (opțional, cât timp eda_and_cases.ipynb e gol)
+notebooks/*.ipynb
+FinGraph/

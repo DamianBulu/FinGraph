@@ -1,0 +1,34 @@
+--index-url https://pypi.org/simple
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# Data & Graph
+yfinance
+pandas
+numpy
+pyarrow
+networkx
+
+# NLP & Local LLM
+transformers
+sentence-transformers
+requests
+
+# ML & GNN
+scikit-learn
+scipy
+xgboost
+torch
+torchvision
+torchaudio
+torch-geometric
+
+# Serving & Dashboard
+fastapi
+uvicorn
+streamlit
+pyvis
+plotly
+
+# Hugging Face & Environment
+datasets
+python-dotenv
